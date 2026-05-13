@@ -122,7 +122,8 @@ Responsável por gerar os imediatos dos formatos:
 
 Seguindo a seguinte ditribuição:
 
-![alt text](image.png)
+<img width="695" height="168" alt="image" src="https://github.com/user-attachments/assets/7b887a4b-c07c-4e9e-a083-575d9b259b3c" />
+
 
 ---
 
