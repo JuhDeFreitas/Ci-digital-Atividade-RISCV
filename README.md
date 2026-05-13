@@ -239,14 +239,16 @@ addi x13, x0, 116   # valor final individualizado
 
 ### Intruções + calculo da ALU:
 
-![alt text](image-1.png)
+<img width="1336" height="288" alt="image" src="https://github.com/user-attachments/assets/54cf24c9-5402-4a7f-82c7-01c862c7519c" />
+
 
 Na imagem é possivel ver o sinal RD contendo o a instrução, os valores de entrada da ALU (A e B) e a respost da ALU com o resultado de cada umas das intruções. Demosntrando que a intrução está sendo lida e executada devidamente , comresultador esperados como listados acima.
 
 ----
 ### Memória de Registradores no decorrer da simulação:
 
-![alt text](image-2.png)
+<img width="947" height="310" alt="image" src="https://github.com/user-attachments/assets/43b430f4-e98e-4231-8aaa-3186e0b7a024" />
+
 
 Demonstra que os valores calculados estão sendo armazendos nos registrardores devidamente.
 
@@ -254,7 +256,8 @@ Demonstra que os valores calculados estão sendo armazendos nos registrardores d
 
 ### Memória de Dados
 
-![alt text](image-4.png)
+<img width="779" height="159" alt="image" src="https://github.com/user-attachments/assets/c778c7bb-382a-4978-bdfa-8556f17b2757" />
+
 
 Na imagem é possivel ver que a partir da conclusão da instrução 06302A23 (sw x3, 116(x0)), que seria uma operão de STORE, é posisvel ler na memória de dados o valor 64, que representa o valor armazenado por esta operação. 
 
